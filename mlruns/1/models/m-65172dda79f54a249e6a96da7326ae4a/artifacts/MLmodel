@@ -1,0 +1,23 @@
+artifact_path: file:///D:/shifted desktop/DS65flaskprojects/loan-ml-devops/mlruns/1/models/m-65172dda79f54a249e6a96da7326ae4a/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.11.2
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.12.0
+model_id: m-65172dda79f54a249e6a96da7326ae4a
+model_size_bytes: 1631
+model_uuid: m-65172dda79f54a249e6a96da7326ae4a
+prompts: null
+run_id: 269dbba0139e4b54ad12d58ee1df1db2
+utc_time_created: '2026-05-21 15:25:42.117600'
